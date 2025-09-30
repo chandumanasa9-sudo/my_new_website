@@ -1,0 +1,24 @@
+body  {
+    font-family:Arial,sans-serif;
+    background-color: id="f0f0f0;
+    text-a;ign:center;
+    padding:50px;
+}
+h1  {
+    color : darkblue;
+}
+p1  {
+color:darkgreen;
+font-size:18px;
+}
+button  {
+    padding: 10px 20px;
+    background:darkblue;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+button:hover  {
+    background: navy
+}
